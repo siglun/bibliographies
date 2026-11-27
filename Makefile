@@ -1,6 +1,6 @@
 
 TEXTS := language-function.text references.text metaphysics.text \
-	misc-biology.text
+	misc-biology.text continental.text
 
 default: bibliography.i
 
