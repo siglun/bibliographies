@@ -220,6 +220,16 @@
 %O https://doi.org/10.1093/oxfordhb/9780190675233.013.30
 
 #
+# Data sources etc
+#
+
+%A Lundberg, Sigfrid
+%T Scripts, data sources and methods
+%O https://github.com/siglun/term-paper-2026-2027/blob/main/functions/data/README.md
+%D 2026
+
+
+#
 # Supporting reading:
 #
 # https://plato.stanford.edu/entries/teleology-biology/
